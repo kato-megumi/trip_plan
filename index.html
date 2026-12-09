@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Toyama Winter Itinerary (Dec 19–20, 2026) | Public Transit &amp; Pilgrimage Guide</title>
-  <meta name="description" content="Complete 2-day public transit winter travel itinerary for Toyama, Japan (December 19–20, 2026) starting Sat 3:30 PM at Toyama Station, featuring Shogawa Gorge cruising, Toyama Bay, and anime/visual novel pilgrimage spots." />
+  <title>Toyama Winter Itinerary (Dec 19–20, 2026) | Public Transit, Sunrise &amp; Gorge Cruise</title>
+  <meta name="description" content="Complete 2-day public transit winter travel itinerary for Toyama, Japan (December 19–20, 2026) starting Sat 3:30 PM at Toyama Station, featuring station hotel comparison, Amaharashi Coast sunrise, Shogawa Gorge cruising, and Toyama Bay." />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -145,30 +145,30 @@
 
       <!-- Subtitle -->
       <p class="text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed mb-8">
-        <strong>2-Day Public Transit &amp; Winter Gorge/Coastal Guide</strong> (Starting Sat 3:30 PM at Toyama Station) — timed for early winter sunset (~4:40 PM), heated Shogawa Gorge cruising, Toyama Bay snowscapes, and P.A. Works / <em>YuruYuri</em> pilgrimage spots.
+        <strong>Public Transit Only &bull; Winter Sunrise &amp; Gorge Cruise Edition</strong> (Starting Sat 3:30 PM at Toyama Station) — timed for evening canal illuminations (~4:40 PM sunset), ~6:55 AM Toyama Bay sunrise, heated Shogawa Gorge cruising, and winter seafood.
       </p>
 
       <!-- Quick Summary Pills -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <div class="glass-pill rounded-2xl p-3.5 sm:p-4">
-          <div class="text-xs text-sky-300 font-semibold uppercase tracking-wider mb-1">Transit Mode</div>
-          <div class="text-sm sm:text-base font-bold text-white">Public Transit Only</div>
+          <div class="text-xs text-sky-300 font-semibold uppercase tracking-wider mb-1">Trip Duration</div>
+          <div class="text-sm sm:text-base font-bold text-white">2 Days / 1 Night</div>
           <div class="text-xs text-slate-300 mt-0.5">Sat 3:30 PM &rarr; Sun Late PM</div>
         </div>
         <div class="glass-pill rounded-2xl p-3.5 sm:p-4">
-          <div class="text-xs text-emerald-300 font-semibold uppercase tracking-wider mb-1">Booking Rules</div>
-          <div class="text-sm sm:text-base font-bold text-white">No Advance Reservations</div>
-          <div class="text-xs text-slate-300 mt-0.5">Except optional sightseeing train</div>
+          <div class="text-xs text-emerald-300 font-semibold uppercase tracking-wider mb-1">Transit Mode</div>
+          <div class="text-sm sm:text-base font-bold text-white">100% Public Transit</div>
+          <div class="text-xs text-slate-300 mt-0.5">Trams, Rail, Bus &amp; River Boat</div>
         </div>
         <div class="glass-pill rounded-2xl p-3.5 sm:p-4">
-          <div class="text-xs text-amber-300 font-semibold uppercase tracking-wider mb-1">Cash Alert</div>
-          <div class="text-sm sm:text-base font-bold text-white">Carry ~¥3,000 Cash</div>
-          <div class="text-xs text-slate-300 mt-0.5">For Sun Kaetsuno Bus &amp; Himi Line</div>
+          <div class="text-xs text-amber-300 font-semibold uppercase tracking-wider mb-1">Winter Sunrise</div>
+          <div class="text-sm sm:text-base font-bold text-white">Sunrise ~6:55–7:00 AM</div>
+          <div class="text-xs text-slate-300 mt-0.5">Amaharashi Coast &amp; Tateyama</div>
         </div>
         <div class="glass-pill rounded-2xl p-3.5 sm:p-4">
-          <div class="text-xs text-teal-200 font-semibold uppercase tracking-wider mb-1">Late Dec Prep</div>
-          <div class="text-sm sm:text-base font-bold text-white">2–10&deg;C (36–50&deg;F)</div>
-          <div class="text-xs text-slate-300 mt-0.5">Waterproof grip shoes &amp; layers</div>
+          <div class="text-xs text-teal-200 font-semibold uppercase tracking-wider mb-1">Payment Prep</div>
+          <div class="text-sm sm:text-base font-bold text-white">Cash + IC Card Guide</div>
+          <div class="text-xs text-slate-300 mt-0.5">Carry ~&yen;3,000+ cash &amp; Suica</div>
         </div>
       </div>
     </div>
@@ -185,21 +185,21 @@
             class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-slate-900 text-white shadow-sm">
             Overview (All)
           </button>
+          <button onclick="switchTab('hotels')" id="tab-hotels" role="tab" aria-selected="false"
+            class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer text-slate-600 hover:bg-slate-100">
+            Hotels (Dec 19)
+          </button>
           <button onclick="switchTab('day1')" id="tab-day1" role="tab" aria-selected="false"
             class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer text-slate-600 hover:bg-slate-100">
-            Day 1 (Sat 3:30 PM)
+            Day 1: Sat, Dec 19
           </button>
           <button onclick="switchTab('day2')" id="tab-day2" role="tab" aria-selected="false"
             class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer text-slate-600 hover:bg-slate-100">
-            Day 2 (Sun Gorge &amp; Bay)
-          </button>
-          <button onclick="switchTab('pilgrimage')" id="tab-pilgrimage" role="tab" aria-selected="false"
-            class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer text-slate-600 hover:bg-slate-100">
-            Anime &amp; VN 聖地巡礼
+            Day 2: Sun, Dec 20
           </button>
           <button onclick="switchTab('tips')" id="tab-tips" role="tab" aria-selected="false"
             class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer text-slate-600 hover:bg-slate-100">
-            Packing &amp; Tips
+            Transit &amp; Packing Tips
           </button>
         </div>
       </div>
@@ -212,16 +212,91 @@
   <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12">
 
     <!-- =======================================================
+         HOTELS (DEC 19): INTERACTIVE COMPARISON & SELECTOR
+    ======================================================== -->
+    <section id="section-hotels" class="tab-section fade-in space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-4">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-700 mb-1">Saturday Night Stay &bull; December 19, 2026</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Station-Front Hotel Options (Pick One)</h2>
+        </div>
+        <div class="inline-flex items-center gap-2 text-xs font-medium text-indigo-900 bg-indigo-50 border border-indigo-200 px-3 py-1.5 rounded-xl self-start sm:self-auto">
+          <span>🏨 Select a hotel to tailor Day 1 &amp; Day 2 transit notes</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <!-- Hotel Option 1: Toyama -->
+        <div id="hotel-card-toyama" onclick="selectHotel('toyama')" role="button" tabindex="0"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectHotel('toyama');}"
+          class="glass-card rounded-2xl p-5 sm:p-6 cursor-pointer transition border-2 border-indigo-600 ring-4 ring-indigo-50/80 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-600 text-white">Option 1 &bull; Toyama Station</span>
+              <span id="hotel-badge-toyama" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200">&#10003; Active Base</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-1">JR-WEST GROUP VIA INN PRIME TOYAMA</h3>
+            <p class="text-xs font-semibold text-teal-800 mb-3">Best for Day 1 convenience &bull; 1–2 min walk from Toyama Station</p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">+</span>
+                <span>Effortless luggage drop right at your <strong>3:30 PM</strong> Saturday arrival and quick walk back after dinner and Kansui Park illuminations.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-amber-600 font-bold mt-0.5">&Delta;</span>
+                <span><strong>Trade-off:</strong> Requires catching an early Ainokaze Toyama Railway train (~18 min) from Toyama to Takaoka on Sunday morning to connect to the JR Himi Line for sunrise.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="pt-3 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-semibold text-slate-800">Typical Rate: &yen;8,000–&yen;13,000 / night</span>
+            <span class="text-slate-500">Verify winter weekend rates &amp; early check-out</span>
+          </div>
+        </div>
+
+        <!-- Hotel Option 2: Takaoka -->
+        <div id="hotel-card-takaoka" onclick="selectHotel('takaoka')" role="button" tabindex="0"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectHotel('takaoka');}"
+          class="glass-card rounded-2xl p-5 sm:p-6 cursor-pointer transition border-2 border-slate-200 hover:border-indigo-300 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-800 text-white">Option 2 &bull; Takaoka Station</span>
+              <span id="hotel-badge-takaoka" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">Click to Select</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-1">Takaoka Manten Hotel Ekimae</h3>
+            <p class="text-xs font-semibold text-sky-800 mb-3">Best for Day 2 sunrise &amp; bus transfer &bull; 1–2 min walk across from Takaoka Station</p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">+</span>
+                <span>Saves <strong>~20–30 minutes</strong> early Sunday morning before the JR Himi Line sunrise train and puts you steps from South Exit Stop #1 for the <strong>9:30 AM Kaetsuno Bus</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-amber-600 font-bold mt-0.5">&Delta;</span>
+                <span><strong>Trade-off:</strong> Store bags in a Toyama Station locker Saturday afternoon and take an 18-minute train west after Kansui Park.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="pt-3 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-semibold text-slate-800">Typical Rate: &yen;7,000–&yen;11,000 / night</span>
+            <span class="text-slate-500">Verify late check-in cutoff if arriving after 9:30 PM</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================
          DAY 1: SATURDAY, DECEMBER 19, 2026 (3:30 PM START)
     ======================================================== -->
-    <section id="section-day1" class="tab-section fade-in space-y-6">
+    <section id="section-day1" class="tab-section fade-in space-y-6 pt-2">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-4">
         <div>
           <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 mb-1">Day 01 &bull; 3:30 PM Start &bull; Downtown Toyama &amp; Canal Lights</span>
           <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Saturday, December 19, 2026</h2>
         </div>
         <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-100 px-3 py-1.5 rounded-xl self-start sm:self-auto">
-          <span>🚃 City Tram + Easy Walkable Loop</span>
+          <span>🚃 City Streetcar + Walkable Loop</span>
         </div>
       </div>
 
@@ -229,7 +304,7 @@
       <div class="bg-teal-50/90 border border-teal-200 rounded-2xl p-4 text-xs sm:text-sm text-teal-950 flex items-start gap-3">
         <span class="text-base mt-0.5">💡</span>
         <div>
-          <strong>Smart 3:30 PM Order Swap:</strong> Because <em>Ikedaya Yasubei Shoten</em> closes at 6:00 PM while the <em>Toyama Glass Art Museum</em> stays open late until 8:00 PM on Saturdays, this schedule visits the apothecary first so you don’t miss either stop.
+          <strong>Smart 3:30 PM Order:</strong> Visiting <em>Ikedaya Yasubei Shoten</em> first ensures you arrive well before its 6:00 PM closing time, while taking advantage of the <em>Toyama Glass Art Museum</em>’s extended Saturday hours until 8:00 PM.
         </div>
       </div>
 
@@ -251,8 +326,11 @@
             </div>
             <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Arrive at Toyama Station &amp; Head Downtown</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Drop your overnight bags at your hotel or a station coin locker, then exit on the <strong>South Side</strong> and take the city streetcar (<strong>Centram</strong> or <strong>Minami-Toyama Line</strong>, 10–14 min) south to the <strong>Nishicho</strong> downtown district.
+              Store your bags at your Toyama hotel or a station coin locker, then exit on the <strong>South Side</strong> and ride the city streetcar (<strong>Centram</strong> or <strong>Minami-Toyama Line</strong>, 10–14 min) to the <strong>Nishicho</strong> downtown area.
             </p>
+            <div id="dynamic-day1-luggage" class="mt-3 p-3 rounded-xl bg-indigo-50/80 border border-indigo-200 text-xs sm:text-sm text-indigo-950">
+              🏨 <strong>Selected Hotel Note (Via Inn Prime Toyama):</strong> Drop your luggage right next to Toyama Station (1–2 min walk) before boarding the south-exit streetcar.
+            </div>
           </div>
         </article>
 
@@ -269,9 +347,9 @@
                 <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 border border-rose-200">Closes 6:00 PM</span>
               </div>
             </div>
-            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Ikedaya Yasubei Shoten (Visited First)</h3>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Ikedaya Yasubei Shoten</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Head straight to this historic wooden apothecary preserving 300 years of Toyama traditional medicine heritage before its 6:00 PM closing time. Browse retro-packaged herbal remedies, see traditional wooden pill-making presses, or warm up with a cup of medicinal herbal tea.
+              Visit this historic traditional medicine shop first (closes at <strong>6:00 PM</strong>) to browse Toyama herbal remedies, traditional pill-making presses, and warm up with a cup of medicinal tea.
             </p>
           </div>
         </article>
@@ -291,7 +369,7 @@
             </div>
             <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Toyama Glass Art Museum (TOYAMA Kirari)</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Walk a few minutes over to Kengo Kuma’s timber-and-glass landmark to explore contemporary glass art, including permanent installations by <strong>Dale Chihuly</strong>. Extended Saturday hours run until <strong>8:00 PM</strong> (last entry 7:30 PM; ¥200 permanent collection), giving you a relaxed visit after sunset.
+              Walk a few minutes over to Kengo Kuma’s timber-and-glass TOYAMA Kirari building to view contemporary glass installations, including permanent works by Dale Chihuly. Saturday hours run until <strong>8:00 PM</strong> (last entry 7:30 PM; ¥200 permanent collection).
             </p>
           </div>
         </article>
@@ -306,24 +384,24 @@
               <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">6:20 PM – 7:30 PM</span>
               <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Walk-in Dinner &amp; Night Castle</span>
             </div>
-            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-3">Dinner &amp; Illuminated Toyama Castle Ruin Park</h3>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-3">Dinner: Toyama Black Ramen or Bay Sushi</h3>
             <div class="grid sm:grid-cols-2 gap-3.5">
               <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
                 <div class="flex items-center justify-between mb-1">
-                  <span class="font-bold text-sm text-slate-900">🍜 Option 1: Toyama Black Ramen</span>
+                  <span class="font-bold text-sm text-slate-900">🍜 For Ramen: Nishicho Taiki</span>
                   <span class="text-[11px] font-semibold text-rose-600">Closes 8:00 PM</span>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Walk directly to <strong>Nishicho Taiki (Nishicho Main Store)</strong> for Toyama’s signature peppery dark soy ramen paired with white rice, then stroll north past the castle moat toward the station.
+                  Walk right over to <strong>Nishicho Taiki (Nishicho Main Store)</strong> for peppery Toyama Black Ramen paired with white rice, then walk north past the castle park toward Toyama Station.
                 </p>
               </div>
               <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
                 <div class="flex items-center justify-between mb-1">
-                  <span class="font-bold text-sm text-slate-900">🍣 Option 2: Castle &amp; Bay Sushi</span>
+                  <span class="font-bold text-sm text-slate-900">🍣 For Sushi: Sushitama</span>
                   <span class="text-[11px] font-semibold text-slate-500">Closes 9:00 PM</span>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Stroll north through the 24-hour illuminated grounds of <strong>Toyama Castle Ruin Park</strong> back to Toyama Station for winter yellowtail (<em>kan-buri</em>) at <strong>Sushitama</strong> in the concourse (join the waitlist tablet on arrival).
+                  Walk north through the illuminated grounds of <strong>Toyama Castle Ruin Park</strong> (open 24 hours) back to Toyama Station for winter yellowtail (<em>kan-buri</em>) at <strong>Sushitama</strong> in the concourse (put your name on the waitlist tablet upon arrival).
                 </p>
               </div>
             </div>
@@ -340,13 +418,15 @@
               <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">7:45 PM – 8:45 PM</span>
               <div class="flex flex-wrap gap-1.5">
                 <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Free (5:00 PM – 10:00 PM)</span>
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200">🎬 Kuromukuro Backdrop</span>
               </div>
             </div>
             <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Winter Illuminations at Kansui Park</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Take a flat 9-minute walk from Toyama Station’s <strong>North Exit</strong> to enjoy free nightly canal lights across <strong>Tenmon Bridge</strong> and the fountain plaza reflections. Anime fans will recognize the park and bridge directly from P.A. Works’ mecha series <strong><em>Kuromukuro</em></strong>.
+              Take a flat 9-minute walk from Toyama Station’s <strong>North Exit</strong> to see the free nightly canal lights (on until <strong>10:00 PM</strong>), including the illuminated <strong>Tenmon Bridge</strong> and fountain plaza reflections. Turn in early so you are ready for Sunday’s sunrise train.
             </p>
+            <div id="dynamic-day1-evening" class="mt-3 p-3 rounded-xl bg-indigo-50/80 border border-indigo-200 text-xs sm:text-sm text-indigo-950">
+              🏨 <strong>Selected Hotel Note (Via Inn Prime Toyama):</strong> Walk 9 minutes back to Toyama Station’s South Side to check in and rest before your ~5:40 AM morning departure.
+            </div>
           </div>
         </article>
 
@@ -354,43 +434,103 @@
     </section>
 
     <!-- =======================================================
-         DAY 2: SUNDAY, DECEMBER 20, 2026
+         DAY 2: SUNDAY, DECEMBER 20, 2026 (SUNRISE & GORGE CRUISE)
     ======================================================== -->
     <section id="section-day2" class="tab-section fade-in space-y-6 pt-2">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-4">
         <div>
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 mb-1">Day 02 &bull; Shogawa Gorge Cruise &amp; Toyama Bay</span>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 mb-1">Day 02 &bull; Sunrise Coast, Shogawa Cruise &amp; Afternoon Choice</span>
           <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Sunday, December 20, 2026</h2>
         </div>
         <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-100 px-3 py-1.5 rounded-xl self-start sm:self-auto">
-          <span>🚆 Ainokaze Rail + Kaetsuno Bus + River Boat</span>
+          <span>🌅 Sunrise ~6:55 AM + Shogawa Gorge Boat</span>
         </div>
       </div>
 
       <!-- Day 2 Timeline -->
       <div class="relative timeline-line space-y-6">
 
-        <!-- Stop 2.1: 8:45 AM – 10:50 AM -->
+        <!-- Stop 2.1: ~5:40 AM – 6:45 AM -->
         <article class="relative pl-10 sm:pl-12">
           <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-slate-900 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
-            08:45
+            05:40
           </div>
           <div class="glass-card rounded-2xl p-5 sm:p-6 transition hover:border-slate-300">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">8:45 AM – 10:50 AM</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">~5:40 AM – 6:45 AM</span>
               <div class="flex flex-wrap gap-1.5">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Train: IC Card OK</span>
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Cash-Only Bus (&yen;1,100 or &yen;900 1-Day Pass)</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Ainokaze: IC Card OK</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">JR Himi Line: Paper Ticket Only</span>
               </div>
             </div>
-            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Train &amp; Bus to Komaki Dock</h3>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Early Trains to Amaharashi Coast</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Take the <strong>Ainokaze Toyama Railway</strong> west to <strong>Takaoka Station</strong> (~18 min, IC Card OK), then catch the <strong>9:30 AM Kaetsuno Bus</strong> from Takaoka <strong>South Exit Stop #1</strong> directly to Komaki (arrives <strong>10:50 AM</strong>). Buy the <strong>¥900 1-Day Free Ticket</strong> at the Takaoka counter before boarding to save over the ¥1,100 cash one-way fare.
+              Take an early <strong>Ainokaze Toyama Railway</strong> train west from Toyama Station to <strong>Takaoka Station</strong> (~18 min, IC card accepted) and transfer to the <strong>JR Himi Line</strong> to <strong>Amaharashi Station</strong> (~20 min; buy a paper ticket at the machine—no IC cards).
+            </p>
+            <div id="dynamic-day2-morning" class="mt-3 p-3 rounded-xl bg-indigo-50/80 border border-indigo-200 text-xs sm:text-sm text-indigo-950">
+              🏨 <strong>Selected Hotel Note (Via Inn Prime Toyama):</strong> Catch the ~5:40 AM Ainokaze train from Toyama Station to Takaoka (~18 min) before transferring to the JR Himi Line.
+            </div>
+            <p class="mt-2.5 text-xs text-slate-500">
+              <em>Schedule note:</em> Early-morning JR Himi Line trains run roughly once per hour—verify exact Sunday first-train departure times ahead of your trip to confirm arrival before sunrise (~6:55–7:00 AM in late December).
             </p>
           </div>
         </article>
 
-        <!-- Stop 2.2: 11:30 AM – 12:30 PM -->
+        <!-- Stop 2.2: 6:55 AM – 7:45 AM -->
+        <article class="relative pl-10 sm:pl-12">
+          <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-amber-500 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
+            06:55
+          </div>
+          <div class="glass-card rounded-2xl p-5 sm:p-6 border border-amber-200/90 transition hover:border-amber-300">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-900 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg">6:55 AM – 7:45 AM</span>
+              <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">5-min walk from station</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Sunrise at Amaharashi Coast</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-3">
+              Walk 5 minutes from Amaharashi Station to the beach viewpoint to watch the sun rise behind pine-topped <strong>Onnaiwa Rock</strong> and the snow-capped <strong>Tateyama Mountain Range</strong> across Toyama Bay.
+            </p>
+            <div class="p-3 rounded-xl bg-amber-50/70 border border-amber-200/80 text-xs sm:text-sm text-slate-700">
+              <strong>Backup Plan (if Sunday’s first Himi Line train arrives after 7:00 AM):</strong> Watch sunrise from <strong>Kansui Park</strong> or <strong>Iwasehama Beach</strong> (via the Toyama Port Line tram from Toyama Station North Exit, ~25 min, IC card accepted) before taking an 8:45 AM train to Takaoka.
+            </div>
+          </div>
+        </article>
+
+        <!-- Stop 2.3: ~8:00 AM – 9:15 AM -->
+        <article class="relative pl-10 sm:pl-12">
+          <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-slate-700 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
+            08:00
+          </div>
+          <div class="glass-card rounded-2xl p-5 sm:p-6 transition hover:border-slate-300">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">~8:00 AM – 9:15 AM</span>
+              <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Buy &yen;900 Bus Pass or Prepare &yen;1,100 Cash</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Return to Takaoka Station &amp; Bus Prep</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Catch a morning JR Himi Line train back to <strong>Takaoka Station</strong> (~20 min), grab a hot convenience-store breakfast, and purchase the <strong>Kaetsuno Bus 1-Day Free Ticket (&yen;900)</strong> at the Takaoka counter (or prepare <strong>&yen;1,100 cash</strong> to pay on board).
+            </p>
+          </div>
+        </article>
+
+        <!-- Stop 2.4: 9:30 AM – 10:50 AM -->
+        <article class="relative pl-10 sm:pl-12">
+          <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-slate-900 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
+            09:30
+          </div>
+          <div class="glass-card rounded-2xl p-5 sm:p-6 transition hover:border-slate-300">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">9:30 AM – 10:50 AM</span>
+              <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Cash / Bus Pass Only</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Kaetsuno Bus to Komaki Dock</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Board the <strong>9:30 AM</strong> Kaetsuno Bus from <strong>Takaoka Station South Exit Stop #1</strong>, arriving directly outside the Shogawa boat terminal at <strong>10:50 AM</strong> (giving you a comfortable 40-minute buffer).
+            </p>
+          </div>
+        </article>
+
+        <!-- Stop 2.5: 11:30 AM – 12:30 PM -->
         <article class="relative pl-10 sm:pl-12">
           <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-teal-800 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
             11:30
@@ -399,18 +539,18 @@
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">11:30 AM – 12:30 PM</span>
               <div class="flex flex-wrap gap-1.5">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">No Reservation Needed (Individual)</span>
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Bring Cash (&yen;3,400 Adult / &yen;1,700 Child)</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Walk-in / No Reservation Needed</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Bring Cash (&yen;3,400 Adult)</span>
               </div>
             </div>
-            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Shogawa Gorge Sightseeing Cruise (Shogawa Yuran)</h3>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Shogawa Gorge Sightseeing Cruise</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Board the <strong>11:30 AM Omaki Onsen Course</strong> (60-minute heated-cabin round trip) through snow-dusted canyon cliffs and vermilion arch bridges to boat-access-only <strong>Omaki Onsen</strong> before docking back at Komaki at 12:30 PM. Walk-in tickets are purchased at the dock counter 15–20 minutes prior.
+              Ride the <strong>11:30 AM Omaki Onsen Course</strong> (60-minute heated-cabin round trip, &yen;3,400 adults, no reservation required for individuals) through snow-dusted steep valley cliffs and red arch bridges to the boat-access-only Omaki Onsen inn before returning to Komaki at 12:30 PM.
             </p>
           </div>
         </article>
 
-        <!-- Stop 2.3: 1:00 PM – 2:15 PM -->
+        <!-- Stop 2.6: 1:00 PM – 2:15 PM -->
         <article class="relative pl-10 sm:pl-12">
           <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-slate-700 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
             13:00
@@ -422,12 +562,12 @@
             </div>
             <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Return Bus to Takaoka Station</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Board the <strong>1:00 PM Kaetsuno Bus</strong> from Komaki back to <strong>Takaoka Station</strong> (arrives ~2:15 PM; allow a 10–15 minute buffer if snow is falling).
+              Take the <strong>1:00 PM</strong> Kaetsuno Bus from Komaki back to <strong>Takaoka Station</strong> (arriving ~2:15 PM; allow a 10–15 minute buffer if snow is falling).
             </p>
           </div>
         </article>
 
-        <!-- Stop 2.4: 2:30 PM – 4:15 PM (Interactive Coastal Switcher) -->
+        <!-- Stop 2.7: 2:30 PM – 4:15 PM (Interactive Afternoon Choice Switcher) -->
         <article class="relative pl-10 sm:pl-12">
           <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-sky-700 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
             14:30
@@ -435,63 +575,56 @@
           <div class="glass-card rounded-2xl p-5 sm:p-6 border-2 border-sky-200/90">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="text-xs font-bold uppercase tracking-wider text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg">2:30 PM – 4:15 PM</span>
-              <span class="text-xs font-semibold text-sky-900 bg-sky-100 px-2.5 py-1 rounded-lg">Interactive Route Switcher: Choose One</span>
+              <span class="text-xs font-semibold text-sky-900 bg-sky-100 px-2.5 py-1 rounded-lg">Interactive Afternoon Switcher: Choose One</span>
             </div>
-            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Sunday Afternoon Coastal Stop</h3>
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Afternoon Seafood or Zen Temple</h3>
             <p class="text-xs sm:text-sm text-slate-600 mb-4">
-              Select <strong>one</strong> coastal highlight from Takaoka Station below to stay comfortably on schedule for your late-afternoon return to Toyama:
+              With Amaharashi Coast already visited at sunrise, choose <strong>one</strong> afternoon stop from Takaoka Station before returning to Toyama:
             </p>
 
             <!-- Switcher Buttons -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-1.5 bg-slate-100 rounded-2xl mb-4 no-print" role="tablist">
-              <button onclick="selectCoast('optionA')" id="btn-optionA" role="tab" aria-selected="true"
-                class="coast-btn py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-900 shadow-sm text-left sm:text-center">
-                🏔️ Option A: Amaharashi Coast (YuruYuri Spot)
+              <button onclick="selectAfternoon('optionA')" id="btn-optionA" role="tab" aria-selected="true"
+                class="afternoon-btn py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-900 shadow-sm text-left sm:text-center">
+                🦀 Option A: Shinminato Kittokito Wharf
               </button>
-              <button onclick="selectCoast('optionB')" id="btn-optionB" role="tab" aria-selected="false"
-                class="coast-btn py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer text-slate-600 hover:text-slate-900 text-left sm:text-center">
-                🦀 Option B: Shinminato Kittokito Wharf
+              <button onclick="selectAfternoon('optionB')" id="btn-optionB" role="tab" aria-selected="false"
+                class="afternoon-btn py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer text-slate-600 hover:text-slate-900 text-left sm:text-center">
+                🏯 Option B: Zuiryu-ji Temple
               </button>
             </div>
 
-            <!-- Option A Panel -->
-            <div id="panel-optionA" class="coast-panel fade-in bg-sky-50/70 rounded-xl p-4 sm:p-5 border border-sky-200/80">
+            <!-- Option A Panel: Shinminato Kittokito Fisherman's Wharf -->
+            <div id="panel-optionA" class="afternoon-panel fade-in bg-teal-50/60 rounded-xl p-4 sm:p-5 border border-teal-200/80">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                <h4 class="font-bold text-base sm:text-lg text-slate-900">Option A: Amaharashi Coast (<em>YuruYuri</em> Pilgrimage Spot)</h4>
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Paper Ticket Only – No IC Cards</span>
-              </div>
-              <p class="text-sm text-slate-700 leading-relaxed mb-3">
-                Ride the <strong>JR Himi Line</strong> from Takaoka (~20 min; buy a paper ticket at the station vending machine) for views of pine-topped <strong>Onnaiwa Rock</strong> and the snow-capped Tateyama peaks across Toyama Bay.
-              </p>
-              <div class="grid sm:grid-cols-2 gap-3 text-xs sm:text-sm">
-                <div class="bg-white p-3 rounded-xl border border-sky-100">
-                  <div class="font-bold text-slate-900 mb-1">3:23 PM Local Train (No Reservation)</div>
-                  <p class="text-slate-600">Unreserved local train arriving 3:43 PM—just buy a paper ticket at Takaoka Station before boarding.</p>
-                </div>
-                <div class="bg-white p-3 rounded-xl border border-sky-100">
-                  <div class="font-bold text-slate-900 mb-1">2:25 PM <em>Belles Montagnes et Mer</em></div>
-                  <p class="text-slate-600">Sightseeing train arriving 2:51 PM—requires an advance <strong>+¥530 seat reservation</strong> via JR-WEST.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Option B Panel -->
-            <div id="panel-optionB" class="coast-panel hidden fade-in bg-teal-50/60 rounded-xl p-4 sm:p-5 border border-teal-200/80">
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                <h4 class="font-bold text-base sm:text-lg text-slate-900">Option B: Shinminato Kittokito Fisherman’s Wharf</h4>
+                <h4 class="font-bold text-base sm:text-lg text-slate-900">Option A: Shinminato Kittokito Fisherman’s Wharf</h4>
                 <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">IC Card OK (Manyosen Tram)</span>
               </div>
               <p class="text-sm text-slate-700 leading-relaxed mb-2">
-                Ride the <strong>Manyosen tram</strong> from Takaoka (~45 min; IC Card OK — watch for the special wrapped <strong><em>Doraemon</em> tram</strong>) for late-afternoon steamed red snow crab (<em>benizuwai-gani</em>) and Toyama Bay white shrimp (<em>shiroebi</em>) before the <strong>5:00 PM</strong> market closing.
+                Take the <strong>Manyosen tram</strong> from Takaoka (~45 min; IC card accepted) to Higashi-Shinminato or Kaiomaru Station and walk ~10 minutes to the wharf for steamed red snow crab (<em>benizuwai-gani</em>) and Toyama Bay white shrimp (<em>shiroebi</em>) before the <strong>5:00 PM</strong> market closing.
               </p>
               <p class="text-xs text-slate-600">
                 <em>Note: Walk-in dining only; the daytime crab auction does not run on Sundays.</em>
               </p>
             </div>
+
+            <!-- Option B Panel: Zuiryu-ji Temple -->
+            <div id="panel-optionB" class="afternoon-panel hidden fade-in bg-sky-50/70 rounded-xl p-4 sm:p-5 border border-sky-200/80">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <h4 class="font-bold text-base sm:text-lg text-slate-900">Option B: Zuiryu-ji Temple (National Treasure)</h4>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">10-min walk from Takaoka Station</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed mb-2">
+                Walk 10 minutes south of Takaoka Station to visit this 17th-century National Treasure Soto Zen temple, renowned for its symmetrical wooden corridors connecting the Sanmon gate, Buddha Hall, and Dharma Hall, plus tranquil stone gardens.
+              </p>
+              <p class="text-xs text-slate-600">
+                <em>December Hours: Open 9:00 AM – 4:30 PM (walk-in admission).</em>
+              </p>
+            </div>
           </div>
         </article>
 
-        <!-- Stop 2.5: 4:30 PM – 5:30 PM -->
+        <!-- Stop 2.8: 4:30 PM – 5:30 PM -->
         <article class="relative pl-10 sm:pl-12">
           <div class="absolute left-0 top-1.5 w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-slate-900 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-md ring-4 ring-slate-50">
             16:30
@@ -503,7 +636,7 @@
             </div>
             <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Return to Toyama Station</h3>
             <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Ride the <strong>Ainokaze Toyama Railway</strong> back to Toyama Station to grab your luggage from the coin lockers/hotel and pick up bamboo-wrapped pressed trout sushi (<strong><em>masuzushi</em></strong>) in the station concourse before your late-afternoon departure.
+              Ride the <strong>Ainokaze Toyama Railway</strong> back to Toyama Station to collect your luggage and pick up bamboo-wrapped pressed trout sushi (<strong><em>masuzushi</em></strong>) in the station concourse before your late-afternoon departure.
             </p>
           </div>
         </article>
@@ -512,138 +645,108 @@
     </section>
 
     <!-- =======================================================
-         ANIME & VISUAL NOVEL PILGRIMAGE (聖地巡礼) TAB
-    ======================================================== -->
-    <section id="section-pilgrimage" class="tab-section fade-in space-y-6 pt-2">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-4">
-        <div>
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-700 mb-1">Home of P.A. Works &amp; Hokuriku Creators</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Anime &amp; Visual Novel 聖地巡礼 Spots</h2>
-        </div>
-        <div class="inline-flex items-center gap-2 text-xs font-medium text-indigo-800 bg-indigo-50 border border-indigo-200 px-3 py-1.5 rounded-xl self-start sm:self-auto">
-          <span>🎬 Integrated Along Your Dec 19–20 Route</span>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-        <!-- Card 1: Kuromukuro -->
-        <div class="glass-card rounded-2xl p-5 sm:p-6">
-          <div class="flex items-center justify-between gap-2 mb-2">
-            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200">Day 1 Route &bull; Zero Detour</span>
-            <span class="text-xs font-medium text-slate-500">P.A. Works (Anime)</span>
-          </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-1.5">Kuromukuro (クロムクロ)</h3>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
-            Set directly in Toyama Prefecture, this mecha series features accurate recreations of <strong>Toyama Station</strong>, <strong>Kansui Park</strong> (including Tenmon Bridge, which you visit Saturday at 7:45 PM), and the <strong>Toyama City Hall Observation Tower</strong> near Toyama Castle Ruin Park.
-          </p>
-          <div class="text-xs font-medium text-slate-700 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200/80">
-            📍 <strong>Spots:</strong> Toyama Station, Fugan Unga Kansui Park, City Hall Tower
-          </div>
-        </div>
-
-        <!-- Card 2: YuruYuri -->
-        <div class="glass-card rounded-2xl p-5 sm:p-6">
-          <div class="flex items-center justify-between gap-2 mb-2">
-            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-sky-50 text-sky-700 border border-sky-200">Day 2 Option A &bull; Direct Match</span>
-            <span class="text-xs font-medium text-slate-500">Manga / Anime</span>
-          </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-1.5">YuruYuri (ゆるゆり)</h3>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
-            Author Namori hails from Toyama, and the characters make pilgrimage trips to real local icons including <strong>Takaoka Station</strong>, <strong>Amaharashi Coast</strong> (Onnaiwa Rock &amp; the JR Himi Line platform), and the <strong>Takaoka Daibutsu</strong> (Great Buddha, a 10-min walk from Takaoka Station).
-          </p>
-          <div class="text-xs font-medium text-slate-700 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200/80">
-            📍 <strong>Spots:</strong> Takaoka Station, Amaharashi Coast, Takaoka Daibutsu
-          </div>
-        </div>
-
-        <!-- Card 3: Doraemon -->
-        <div class="glass-card rounded-2xl p-5 sm:p-6">
-          <div class="flex items-center justify-between gap-2 mb-2">
-            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200">Day 2 Option B &bull; Takaoka</span>
-            <span class="text-xs font-medium text-slate-500">Fujiko F. Fujio</span>
-          </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-1.5">Doraemon (ドラえもん)</h3>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
-            Takaoka is the birthplace of co-creator Fujiko F. Fujio. If you ride the <strong>Manyosen tram</strong> to Shinminato Wharf on Day 2, watch for the blue wrapped <strong>Doraemon Tram</strong>, or visit the character statues at <strong>Takaoka Otogi no Mori Park</strong> near Shin-Takaoka Station.
-          </p>
-          <div class="text-xs font-medium text-slate-700 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200/80">
-            📍 <strong>Spots:</strong> Manyosen Doraemon Tram, Takaoka Otogi no Mori Park
-          </div>
-        </div>
-
-        <!-- Card 4: True Tears & Sakura Quest -->
-        <div class="glass-card rounded-2xl p-5 sm:p-6">
-          <div class="flex items-center justify-between gap-2 mb-2">
-            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-purple-50 text-purple-700 border border-purple-200">Near Shogawa &bull; Optional Swap</span>
-            <span class="text-xs font-medium text-slate-500">Visual Novel &amp; P.A. Works</span>
-          </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-1.5">True Tears (VN/Anime) &amp; Sakura Quest</h3>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
-            P.A. Works’ studio headquarters sits in <strong>Nanto City</strong> just west of Shogawa Gorge. <em>True Tears</em> (originally a La’cryma visual novel) and <em>Sakura Quest</em> model their towns on the <strong>Johana</strong> district—featuring <strong>Johana Station</strong> (with an anime corner inside) and <strong>Zenryu-ji Temple</strong>.
-          </p>
-          <div class="text-xs font-medium text-slate-700 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200/80">
-            📍 <strong>Spots:</strong> Nanto City / Johana Station &amp; Zenryu-ji (~30 min from Tonami/Shogawa)
-          </div>
-        </div>
-
-        <!-- Card 5: Wolf Children -->
-        <div class="glass-card rounded-2xl p-5 sm:p-6 md:col-span-2">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Toyama Station + Kamiichi Mountain Side Trip</span>
-            <span class="text-xs font-medium text-slate-500">Mamoru Hosoda Film</span>
-          </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-1.5">Wolf Children (おおかみこどもの雨と雪)</h3>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Directed by Toyama-born Mamoru Hosoda, the film features <strong>Toyama Station</strong> and the snow-covered Tateyama peaks, while the real-world model for Hana’s countryside house (<em>Hana no Ie</em>) stands in <strong>Kamiichi</strong> (~25 min east via Toyama Chiho Railway + local bus/taxi). <em>Winter note: Check snow conditions and seasonal open hours before heading into the Kamiichi foothills in late December.</em>
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- =======================================================
-         PACKING & TRANSIT TIPS TAB
+         TRANSIT & PACKING TIPS TAB
     ======================================================== -->
     <section id="section-tips" class="tab-section fade-in space-y-8 pt-2">
       <div class="border-b border-slate-200 pb-4">
-        <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 mb-1">Winter Logistics &amp; Payment Rules</span>
-        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Packing Checklist &amp; Transit Cheat Sheet</h2>
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 mb-1">Payments, Booking Rules &amp; Cold-Weather Gear</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Transit &amp; Packing Tips</h2>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- Payment Cheat Sheet & Reservation Summary (7 Cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <h3 class="text-lg font-bold text-slate-900 mb-2">💳 Payment Cheat Sheet (IC Card vs. Cash/Paper Ticket)</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mb-4 leading-relaxed">
+              Nationwide IC cards (Suica, ICOCA, PASMO) work on city trams, the Ainokaze line, and the Manyosen tram, while the Kaetsuno Bus and JR Himi Line require cash or paper tickets.
+            </p>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-slate-900 text-white">
+                    <th class="py-3 px-3.5 font-semibold">Transit / Stop</th>
+                    <th class="py-3 px-3.5 font-semibold">Payment Method</th>
+                    <th class="py-3 px-3.5 font-semibold">Details</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="py-3 px-3.5 font-medium text-slate-900">Toyama City Streetcars</td>
+                    <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">IC Card Accepted</span></td>
+                    <td class="py-3 px-3.5 text-slate-600">Centram &amp; Minami-Toyama lines</td>
+                  </tr>
+                  <tr class="bg-slate-50/50">
+                    <td class="py-3 px-3.5 font-medium text-slate-900">Ainokaze Toyama Railway</td>
+                    <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">IC Card Accepted</span></td>
+                    <td class="py-3 px-3.5 text-slate-600">Toyama &harr; Takaoka (~18 min)</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3.5 font-medium text-slate-900">JR Himi Line (Amaharashi)</td>
+                    <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 font-semibold text-xs border border-amber-200">Paper Ticket Required</span></td>
+                    <td class="py-3 px-3.5 text-slate-600">No IC cards; buy at vending machine</td>
+                  </tr>
+                  <tr class="bg-slate-50/50">
+                    <td class="py-3 px-3.5 font-medium text-slate-900">Kaetsuno Bus (to Komaki)</td>
+                    <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 font-semibold text-xs border border-amber-200">Cash / Bus Pass Only</span></td>
+                    <td class="py-3 px-3.5 text-slate-600">&yen;900 1-Day Pass or &yen;1,100 cash one-way</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3.5 font-medium text-slate-900">Shogawa Gorge Cruise</td>
+                    <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 font-semibold text-xs border border-amber-200">Cash Recommended</span></td>
+                    <td class="py-3 px-3.5 text-slate-600">&yen;3,400 adults at Komaki dock counter</td>
+                  </tr>
+                  <tr class="bg-slate-50/50">
+                    <td class="py-3 px-3.5 font-medium text-slate-900">Manyosen Tram (Option A)</td>
+                    <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">IC Card Accepted</span></td>
+                    <td class="py-3 px-3.5 text-slate-600">Takaoka &rarr; Shinminato (~45 min)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Reservation Status Summary -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <h3 class="text-lg font-bold text-slate-900 mb-2">🎟️ Reservation Status Summary</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
+              <strong>No advance reservations are required</strong> for individual walk-in travelers across all attractions, museums, restaurants, local buses, and the Shogawa Gorge Sightseeing Cruise (only groups of 8+ require cruise reservations).
+            </p>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700">
+              <strong>Only Optional Exceptions:</strong> All-reserved <em>Kagayaki</em> Hokuriku Shinkansen trains into Toyama (use <em>Hakutaka</em>/<em>Tsurugi</em> non-reserved cars instead), or if you choose to ride the special weekend <em>Belles Montagnes et Mer</em> sightseeing train (+&yen;530 reserved seat).
+            </div>
+          </div>
+        </div>
 
         <!-- Interactive Packing Checklist (5 Cols) -->
         <div class="lg:col-span-5 glass-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
               <h3 class="text-lg font-bold text-slate-900">❄️ Winter Packing Checklist</h3>
-              <span id="pack-progress" class="text-xs font-bold text-teal-800 bg-teal-50 border border-teal-200 px-2.5 py-1 rounded-lg">0 / 7 Packed</span>
+              <span id="pack-progress" class="text-xs font-bold text-teal-800 bg-teal-50 border border-teal-200 px-2.5 py-1 rounded-lg">0 / 6 Packed</span>
             </div>
             <p class="text-xs sm:text-sm text-slate-600 mb-4 leading-relaxed">
-              Late December sees <strong>2–10&deg;C (36–50&deg;F)</strong>—wet sleet or light snow in Toyama City and dusted snow along Shogawa Gorge cliffs. Progress saves automatically in your browser.
+              Pre-dawn temperatures at Amaharashi Coast around 6:55 AM hover near <strong>2–3&deg;C (36–37&deg;F)</strong> with bay breezes. Your checklist saves automatically in this browser.
             </p>
 
-            <div class="space-y-2 text-xs sm:text-sm" id="packing-list">
+            <div class="space-y-2.5 text-xs sm:text-sm" id="packing-list">
               <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
                 <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
-                <span class="text-slate-800">Waterproof boots/shoes with good grip</span>
+                <span class="text-slate-800">Waterproof shoes or boots with good tread</span>
               </label>
               <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
                 <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
-                <span class="text-slate-800">Wind-resistant winter coat</span>
+                <span class="text-slate-800">Warm, wind-resistant winter coat</span>
               </label>
               <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
                 <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
-                <span class="text-slate-800">Warm gloves, scarf &amp; thermal layers</span>
+                <span class="text-slate-800">Gloves &amp; warm thermal layers (for pre-dawn sunrise)</span>
               </label>
               <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
                 <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
-                <span class="text-slate-800">Compact folding umbrella (sleet/rain)</span>
-              </label>
-              <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
-                <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
-                <span class="text-slate-800">~¥3,000–¥5,000 cash in ¥1,000 bills &amp; coins</span>
+                <span class="text-slate-800">~&yen;3,000+ cash in &yen;1,000 bills &amp; coins</span>
               </label>
               <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
                 <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
@@ -651,72 +754,15 @@
               </label>
               <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50/70 hover:bg-slate-100/80 cursor-pointer border border-slate-200/70 transition">
                 <input type="checkbox" class="pack-check w-4 h-4 rounded text-teal-700 focus:ring-teal-600" onchange="updatePacking()" />
-                <span class="text-slate-800">Portable power bank (cold drains batteries)</span>
+                <span class="text-slate-800">Compact folding umbrella (winter sleet/rain)</span>
               </label>
             </div>
           </div>
 
-          <div class="mt-4 pt-3 border-t border-slate-200 flex justify-end no-print">
+          <div class="mt-5 pt-3 border-t border-slate-200 flex justify-end no-print">
             <button onclick="resetPacking()" class="text-xs font-semibold text-slate-500 hover:text-rose-600 transition cursor-pointer">
               Reset Checklist
             </button>
-          </div>
-        </div>
-
-        <!-- Payment & Reservation Cheat Sheet Table (7 Cols) -->
-        <div class="lg:col-span-7 glass-card rounded-2xl p-5 sm:p-6">
-          <h3 class="text-lg font-bold text-slate-900 mb-2">💳 Payment &amp; Reservation Cheat Sheet</h3>
-          <p class="text-xs sm:text-sm text-slate-600 mb-4 leading-relaxed">
-            Quick reference comparing <strong>IC Card vs. Cash-only</strong> segments and <strong>Walk-in vs. Reserved</strong> rules across all two days.
-          </p>
-
-          <div class="overflow-x-auto rounded-xl border border-slate-200">
-            <table class="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr class="bg-slate-900 text-white">
-                  <th class="py-3 px-3.5 font-semibold">Segment / Stop</th>
-                  <th class="py-3 px-3.5 font-semibold">Payment Method</th>
-                  <th class="py-3 px-3.5 font-semibold">Booking Rule</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-slate-200 bg-white">
-                <tr>
-                  <td class="py-3 px-3.5 font-medium text-slate-900">Toyama City Streetcars</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">IC Card OK</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">Walk-in (tap on exit)</td>
-                </tr>
-                <tr class="bg-slate-50/50">
-                  <td class="py-3 px-3.5 font-medium text-slate-900">Glass Museum &amp; Ikedaya</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-semibold text-xs">Cash / Card</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">Walk-in (&yen;200 museum)</td>
-                </tr>
-                <tr>
-                  <td class="py-3 px-3.5 font-medium text-slate-900">Ainokaze Toyama Railway</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">IC Card OK</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">Walk-in (no reserved seats)</td>
-                </tr>
-                <tr class="bg-slate-50/50">
-                  <td class="py-3 px-3.5 font-medium text-slate-900">Kaetsuno Bus (to Komaki)</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 font-semibold text-xs border border-amber-200">Cash Only</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">Walk-in (&yen;900 1-Day Pass or &yen;1,100)</td>
-                </tr>
-                <tr>
-                  <td class="py-3 px-3.5 font-medium text-slate-900">Shogawa Gorge Cruise</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 font-semibold text-xs border border-amber-200">Cash Recommended</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">Walk-in (&yen;3,400; groups 8+ reserve)</td>
-                </tr>
-                <tr class="bg-slate-50/50">
-                  <td class="py-3 px-3.5 font-medium text-slate-900">JR Himi Line (Option A)</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 font-semibold text-xs border border-amber-200">Paper Ticket Only</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">3:23 PM Walk-in / 2:25 PM <strong>Reserved (+&yen;530)</strong></td>
-                </tr>
-                <tr>
-                  <td class="py-3 px-3.5 font-medium text-slate-900">Manyosen Tram (Option B)</td>
-                  <td class="py-3 px-3.5"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">IC Card OK</span></td>
-                  <td class="py-3 px-3.5 text-slate-600">Walk-in (every 15–30 min)</td>
-                </tr>
-              </tbody>
-            </table>
           </div>
         </div>
 
@@ -731,10 +777,10 @@
   <footer class="border-t border-slate-200 bg-white mt-12 py-8">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
       <div>
-        <span class="font-semibold text-slate-700">Toyama Winter Itinerary (Dec 19–20, 2026)</span> &bull; 3:30 PM Start Edition
+        <span class="font-semibold text-slate-700">Toyama Winter Itinerary (Dec 19–20, 2026)</span> &bull; Public Transit, Sunrise &amp; Gorge Cruise Edition
       </div>
       <div>
-        Confirm Sunday JR Himi Line &amp; Kaetsuno Bus departures at Toyama/Takaoka stations upon arrival.
+        Verify Sunday first-train JR Himi Line departures &amp; winter hotel rates prior to travel.
       </div>
     </div>
   </footer>
@@ -744,13 +790,13 @@
   ========================================================== -->
   <script>
     /**
-     * Switch active view tab ('all' | 'day1' | 'day2' | 'pilgrimage' | 'tips')
+     * Switch active view tab ('all' | 'hotels' | 'day1' | 'day2' | 'tips')
      */
     function switchTab(tabName) {
       const sections = {
+        hotels: document.getElementById('section-hotels'),
         day1: document.getElementById('section-day1'),
         day2: document.getElementById('section-day2'),
-        pilgrimage: document.getElementById('section-pilgrimage'),
         tips: document.getElementById('section-tips')
       };
 
@@ -786,10 +832,62 @@
       }
     }
 
+    const HOTEL_STORAGE_KEY = 'toyama_dec2026_selected_hotel_v1';
+
     /**
-     * Switch Sunday afternoon coastal option ('optionA' | 'optionB')
+     * Select Saturday night hotel ('toyama' | 'takaoka') and dynamically tailor Day 1 & Day 2 transit notes
      */
-    function selectCoast(option) {
+    function selectHotel(hotel) {
+      const cardToyama = document.getElementById('hotel-card-toyama');
+      const cardTakaoka = document.getElementById('hotel-card-takaoka');
+      const badgeToyama = document.getElementById('hotel-badge-toyama');
+      const badgeTakaoka = document.getElementById('hotel-badge-takaoka');
+
+      const noteDay1Luggage = document.getElementById('dynamic-day1-luggage');
+      const noteDay1Evening = document.getElementById('dynamic-day1-evening');
+      const noteDay2Morning = document.getElementById('dynamic-day2-morning');
+
+      if (hotel === 'toyama') {
+        cardToyama.classList.add('border-indigo-600', 'ring-4', 'ring-indigo-50/80');
+        cardToyama.classList.remove('border-slate-200');
+        badgeToyama.textContent = '\u2713 Active Base';
+        badgeToyama.className = 'text-xs font-bold px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200';
+
+        cardTakaoka.classList.remove('border-indigo-600', 'ring-4', 'ring-indigo-50/80');
+        cardTakaoka.classList.add('border-slate-200');
+        badgeTakaoka.textContent = 'Click to Select';
+        badgeTakaoka.className = 'text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600';
+
+        noteDay1Luggage.innerHTML = '🏨 <strong>Selected Hotel Note (Via Inn Prime Toyama):</strong> Drop your luggage right next to Toyama Station (1–2 min walk) before boarding the south-exit streetcar.';
+        noteDay1Evening.innerHTML = '🏨 <strong>Selected Hotel Note (Via Inn Prime Toyama):</strong> Walk 9 minutes back to Toyama Station’s South Side to check in and rest before your ~5:40 AM morning departure.';
+        noteDay2Morning.innerHTML = '🏨 <strong>Selected Hotel Note (Via Inn Prime Toyama):</strong> Catch the ~5:40 AM Ainokaze train from Toyama Station to Takaoka (~18 min) before transferring to the JR Himi Line.';
+      } else {
+        cardTakaoka.classList.add('border-indigo-600', 'ring-4', 'ring-indigo-50/80');
+        cardTakaoka.classList.remove('border-slate-200');
+        badgeTakaoka.textContent = '\u2713 Active Base';
+        badgeTakaoka.className = 'text-xs font-bold px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200';
+
+        cardToyama.classList.remove('border-indigo-600', 'ring-4', 'ring-indigo-50/80');
+        cardToyama.classList.add('border-slate-200');
+        badgeToyama.textContent = 'Click to Select';
+        badgeToyama.className = 'text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600';
+
+        noteDay1Luggage.innerHTML = '🏨 <strong>Selected Hotel Note (Takaoka Manten Hotel Ekimae):</strong> Place your overnight bag in a Toyama Station coin locker upon arrival at 3:30 PM before riding the streetcar downtown.';
+        noteDay1Evening.innerHTML = '🏨 <strong>Selected Hotel Note (Takaoka Manten Hotel Ekimae):</strong> After Kansui Park, collect your locker bag at Toyama Station and take the <strong>Ainokaze Toyama Railway</strong> (~18 min west, IC card OK) to check in across from Takaoka Station (check late check-in cutoff if arriving after 9:30 PM).';
+        noteDay2Morning.innerHTML = '🏨 <strong>Selected Hotel Note (Takaoka Manten Hotel Ekimae):</strong> You save ~20–30 minutes of morning travel! Walk 1–2 minutes across to Takaoka Station and board the early JR Himi Line train directly to Amaharashi Station (~20 min; paper ticket required).';
+      }
+
+      try {
+        localStorage.setItem(HOTEL_STORAGE_KEY, hotel);
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    /**
+     * Switch Sunday afternoon choice ('optionA' | 'optionB')
+     */
+    function selectAfternoon(option) {
       const btnA = document.getElementById('btn-optionA');
       const btnB = document.getElementById('btn-optionB');
       const panelA = document.getElementById('panel-optionA');
@@ -820,7 +918,7 @@
       }
     }
 
-    const STORAGE_KEY = 'toyama_dec2026_packing_v2';
+    const STORAGE_KEY = 'toyama_dec2026_packing_v3';
 
     /**
      * Update packing checklist counter and save state to localStorage
@@ -849,7 +947,7 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(states));
       } catch (e) {
-        // Ignore storage errors in sandboxed iframes
+        // Ignore storage errors
       }
     }
 
@@ -865,6 +963,11 @@
 
     window.addEventListener('DOMContentLoaded', () => {
       try {
+        const savedHotel = localStorage.getItem(HOTEL_STORAGE_KEY);
+        if (savedHotel === 'takaoka' || savedHotel === 'toyama') {
+          selectHotel(savedHotel);
+        }
+
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
         if (Array.isArray(saved)) {
           const checkboxes = document.querySelectorAll('.pack-check');
